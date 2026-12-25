@@ -31,7 +31,7 @@ Sync your Claude Code sessions across devices with encrypted cloud storage.
 
 In a Claude Code session, run:
 ```
-/plugin marketplace add realitorg/claude-sync
+/plugin marketplace add realitorg-oss/claude-sync
 /plugin install claude-sync
 ```
 
@@ -122,7 +122,7 @@ The plugin checks the configuration status on session start. Automatic pull and 
 2. Install argon2: `pip3 install argon2-cffi`
 3. Install the plugin:
    ```
-   /plugin marketplace add realitorg/claude-sync
+   /plugin marketplace add realitorg-oss/claude-sync
    /plugin install claude-sync
    ```
 4. Run `/sync-init`

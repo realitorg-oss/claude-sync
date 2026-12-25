@@ -93,5 +93,5 @@ Use `--passphrase` if you entered the wrong passphrase on a new device.
 
 ## More Info
 
-- CLI docs: https://github.com/realitorg/claude-sync
-- Report issues: https://github.com/realitorg/claude-sync/issues
+- CLI docs: https://github.com/realitorg-oss/claude-sync
+- Report issues: https://github.com/realitorg-oss/claude-sync/issues
